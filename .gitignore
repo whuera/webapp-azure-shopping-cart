@@ -11,3 +11,6 @@ coverage
 
 # Claude Code local settings
 .claude/settings.local.json
+
+# HarnessKit per-session logs (auto-generated)
+.harnesskit/session-logs/
